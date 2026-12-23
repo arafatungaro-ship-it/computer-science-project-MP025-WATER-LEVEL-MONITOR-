@@ -54,7 +54,7 @@ Run the Python program.
 Alternatively, open a terminal in the
 project folder and execute:
 
-python computer science project.py
+python "computer science project.py"
 
 Step 5:
 The program reads the CSV file, performs
