@@ -27,7 +27,7 @@ The program uses the following Python libraries:
 - math: To perform mathematical calculations.
 - matplotlib: To generate graphs.
 
-The csv, math, and datetime libraries are
+The csv and math libraries are
 included with Python.
 
 Install matplotlib using:
